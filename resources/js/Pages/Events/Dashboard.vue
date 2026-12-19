@@ -1329,7 +1329,7 @@ const detailModalTitle = computed(() => {
     }
 
     if (detailModal.value === 'topup') {
-        return `${props.event.title} — Top up por dia`;
+        return `${props.event.title} — Event Card por dia`;
     }
 
     return `${props.event.title} — Detalhe por dia`;
@@ -2600,7 +2600,7 @@ function getDifferenceClass(value: number | null) {
                                 <header>
                                     <div>
                                         <span>{{ blockHelper('chart_financial', 'Leitura financeira') }}</span>
-                                        <h4>{{ blockLabel('chart_financial', 'Vendas e carregamentos Top up') }}</h4>
+                                        <h4>{{ blockLabel('chart_financial', 'Vendas e carregamentos Event Card') }}</h4>
                                     </div>
                                 </header>
 
@@ -2609,10 +2609,10 @@ function getDifferenceClass(value: number | null) {
                                         class="report-dashboard-analytics-donut report-dashboard-analytics-financial-donut"
                                         :style="chartFinancialDonutStyle"
                                         role="img"
-                                        :aria-label="`Vendas de consumo: ${formatMoney(props.paymentSummary.total_without_zt)}, carregamentos Top up: ${formatMoney(props.paymentSummary.top_up_loaded)}`"
+                                        :aria-label="`Vendas de consumo: ${formatMoney(props.paymentSummary.total_without_zt)}, carregamentos Event Card: ${formatMoney(props.paymentSummary.top_up_loaded)}`"
                                     >
                                         <div>
-                                            <small>{{ metricLabel('total_with_zt', 'Total com Top up') }}</small>
+                                            <small>{{ metricLabel('total_with_zt', 'Total com Event Card') }}</small>
                                             <strong>{{ formatMoney(props.paymentSummary.total_with_zt) }}</strong>
                                         </div>
                                     </div>
@@ -2624,7 +2624,7 @@ function getDifferenceClass(value: number | null) {
                                         </article>
                                         <article v-if="metricIsVisible('top_up_value')">
                                             <i class="is-zt" />
-                                            <span><small>{{ metricLabel('top_up_value', 'Valor Top up') }}</small><strong>{{ formatMoney(props.paymentSummary.top_up_loaded) }}</strong></span>
+                                            <span><small>{{ metricLabel('top_up_value', 'Valor Event Card') }}</small><strong>{{ formatMoney(props.paymentSummary.top_up_loaded) }}</strong></span>
                                             <em>{{ chartFinancialZtPercentage.toFixed(1).replace('.', ',') }}%</em>
                                         </article>
                                         <article v-if="metricIsVisible('other_movements')" class="is-outside-total">
@@ -2634,7 +2634,7 @@ function getDifferenceClass(value: number | null) {
                                         </article>
                                         <div class="report-dashboard-analytics-financial-zt-flow">
                                             <header>
-                                                <span>Distribuição do valor Top up</span>
+                                                <span>Distribuição do valor Event Card</span>
                                                 <small>{{ formatNumber(props.paymentSummary.top_up_documents_count) }} carregamentos</small>
                                             </header>
                                             <div>
@@ -3087,7 +3087,7 @@ function getDifferenceClass(value: number | null) {
                     <div v-else-if="activeSection === 'reconciliation'" class="contacto-menu-page">
                         <section v-if="showZtCard" class="contacto-payment-overview">
                             <article class="contacto-payment-total">
-                                <span>Carregamentos Top up</span>
+                                <span>Carregamentos Event Card</span>
                                 <strong>{{ formatMoney(props.paymentSummary.top_up_loaded) }}</strong>
                                 <small>{{ formatNumber(props.paymentSummary.top_up_documents_count) }} carregamentos registados</small>
                             </article>
@@ -3105,10 +3105,10 @@ function getDifferenceClass(value: number | null) {
                                 <article>
                                     <span>Valor gasto</span>
                                     <strong>{{ formatMoney(props.paymentSummary.top_up_spent) }}</strong>
-                                    <small>Consumo Top up</small>
+                                    <small>Consumo Event Card</small>
                                 </article>
                                 <article>
-                                    <span>Total com Top up</span>
+                                    <span>Total com Event Card</span>
                                     <strong>{{ formatMoney(props.paymentSummary.total_with_zt) }}</strong>
                                     <small>Vendas + carregamentos</small>
                                 </article>
@@ -3418,7 +3418,7 @@ function getDifferenceClass(value: number | null) {
                                 <span v-if="metricIsVisible('loaded')">{{ metricLabel('loaded', 'Valor carregado') }}</span><strong v-if="metricIsVisible('loaded')">{{ formatMoney(day.top_up_loaded) }}</strong>
                                 <span v-if="metricIsVisible('spent')">{{ metricLabel('spent', 'Valor gasto') }}</span><strong v-if="metricIsVisible('spent')">{{ formatMoney(day.top_up_spent) }}</strong>
                                 <span v-if="metricIsVisible('remaining')">{{ metricLabel('remaining', 'Remanescente') }}</span><strong v-if="metricIsVisible('remaining')">{{ formatMoney(day.top_up_remaining) }}</strong>
-                                <span v-if="metricIsVisible('top_up_count')">{{ metricLabel('top_up_count', 'Carregamentos Top up') }}</span><strong v-if="metricIsVisible('top_up_count')">{{ formatNumber(day.top_up_documents_count) }}</strong>
+                                <span v-if="metricIsVisible('top_up_count')">{{ metricLabel('top_up_count', 'Carregamentos Event Card') }}</span><strong v-if="metricIsVisible('top_up_count')">{{ formatNumber(day.top_up_documents_count) }}</strong>
                             </div>
                         </article>
 
