@@ -1923,7 +1923,7 @@ class EventDashboardController extends Controller
         ];
         $paymentDefinitions = [
             ['key' => 'multibanco', 'label' => 'Multibanco'],
-            ['key' => 'zticket', 'label' => 'Top up'],
+            ['key' => 'zticket', 'label' => 'Event Card'],
             ['key' => 'cash', 'label' => 'Dinheiro'],
             ['key' => 'other', 'label' => 'Outros'],
         ];
