@@ -1123,7 +1123,7 @@ const deleteEvent = async (event: EventItem) => {
                             <img src="/images/zicket-logo.png" alt="Zicket" />
                             <div>
                                 <span>Integrações</span>
-                                <strong>Zicket / Top up</strong>
+                                <strong>Zicket / Event Card</strong>
                             </div>
                         </div>
 
@@ -1134,8 +1134,8 @@ const deleteEvent = async (event: EventItem) => {
                                 type="checkbox"
                             />
                             <span>
-                                <strong>Mostrar Top up no dashboard</strong>
-                                <small>Use quando o evento tiver carregamentos ou pagamentos Top up.</small>
+                                <strong>Mostrar Event Card no dashboard</strong>
+                                <small>Use quando o evento tiver carregamentos ou pagamentos Event Card.</small>
                             </span>
                         </label>
                         <p
@@ -1343,7 +1343,7 @@ const deleteEvent = async (event: EventItem) => {
                             <img src="/images/zicket-logo.png" alt="Zicket" />
                             <div>
                                 <span>Integrações</span>
-                                <strong>Zicket / Top up</strong>
+                                <strong>Zicket / Event Card</strong>
                             </div>
                         </div>
 
@@ -1354,8 +1354,8 @@ const deleteEvent = async (event: EventItem) => {
                                 type="checkbox"
                             />
                             <span>
-                                <strong>Mostrar Top up no dashboard</strong>
-                                <small>Desligue para eventos sem carregamentos Top up.</small>
+                                <strong>Mostrar Event Card no dashboard</strong>
+                                <small>Desligue para eventos sem carregamentos Event Card.</small>
                             </span>
                         </label>
                         <p
