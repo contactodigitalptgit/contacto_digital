@@ -2619,7 +2619,7 @@ function getDifferenceClass(value: number | null) {
                                     <div class="report-dashboard-analytics-financial-legend">
                                         <article v-if="metricIsVisible('total_without_zt')">
                                             <i class="is-sales" />
-                                            <span><small>{{ metricLabel('total_without_zt', 'Total sem Top up') }}</small><strong>{{ formatMoney(props.paymentSummary.total_without_zt) }}</strong></span>
+                                            <span><small>{{ metricLabel('total_without_zt', 'Total') }}</small><strong>{{ formatMoney(props.paymentSummary.total_without_zt) }}</strong></span>
                                             <em>{{ chartFinancialSalesPercentage.toFixed(1).replace('.', ',') }}%</em>
                                         </article>
                                         <article v-if="metricIsVisible('top_up_value')">
@@ -3136,7 +3136,7 @@ function getDifferenceClass(value: number | null) {
                                 <small>{{ getPaymentShare(props.paymentSummary.multibanco) }}</small>
                             </article>
                             <article v-if="showZtCard && metricIsVisible('zticket')">
-                                <span>{{ metricLabel('zticket', 'Top up') }}</span>
+                                <span>{{ metricLabel('zticket', 'Event Card') }}</span>
                                 <strong>{{ formatMoney(props.paymentSummary.zticket) }}</strong>
                                 <small>{{ getPaymentShare(props.paymentSummary.zticket) }}</small>
                             </article>
@@ -3166,7 +3166,7 @@ function getDifferenceClass(value: number | null) {
                                         <tr>
                                             <th>Device</th>
                                             <th v-if="metricIsVisible('multibanco')" class="text-right">{{ metricLabel('multibanco', 'Multibanco') }}</th>
-                                            <th v-if="showZtCard && metricIsVisible('zticket')" class="text-right">{{ metricLabel('zticket', 'Top up') }}</th>
+                                            <th v-if="showZtCard && metricIsVisible('zticket')" class="text-right">{{ metricLabel('zticket', 'Event Card') }}</th>
                                             <th v-if="metricIsVisible('cash')" class="text-right">{{ metricLabel('cash', 'Dinheiro') }}</th>
                                             <th v-if="metricIsVisible('other_payments')" class="text-right">Outros</th>
                                             <th class="text-right">Pagamentos</th>
@@ -3398,7 +3398,7 @@ function getDifferenceClass(value: number | null) {
                             <h4>{{ day.label }}</h4>
                             <div class="report-dashboard-detail-grid">
                                 <span v-if="metricIsVisible('multibanco')">{{ metricLabel('multibanco', 'Multibanco') }}</span><strong v-if="metricIsVisible('multibanco')">{{ formatMoney(day.multibanco) }}</strong>
-                                <span v-if="showZtPaymentDetails && metricIsVisible('zticket')">{{ metricLabel('zticket', 'Top up') }}</span><strong v-if="showZtPaymentDetails && metricIsVisible('zticket')">{{ formatMoney(day.zticket) }}</strong>
+                                <span v-if="showZtPaymentDetails && metricIsVisible('zticket')">{{ metricLabel('zticket', 'Event Card') }}</span><strong v-if="showZtPaymentDetails && metricIsVisible('zticket')">{{ formatMoney(day.zticket) }}</strong>
                                 <span v-if="metricIsVisible('cash')">{{ metricLabel('cash', 'Dinheiro') }}</span><strong v-if="metricIsVisible('cash')">{{ formatMoney(day.cash) }}</strong>
                                 <span v-if="day.other !== 0 && metricIsVisible('other_payments')">{{ metricLabel('other_payments', 'Outros pagamentos') }}</span><strong v-if="day.other !== 0 && metricIsVisible('other_payments')">{{ formatMoney(day.other) }}</strong>
                             </div>

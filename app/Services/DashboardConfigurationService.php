@@ -40,7 +40,7 @@ class DashboardConfigurationService
         'total_with_zt' => ['group' => 'movement', 'label' => 'Total com Top up', 'helper' => 'Vendas + carregamentos', 'requires_zt' => true],
         'other_movements' => ['group' => 'movement', 'label' => 'Outros movimentos', 'helper' => 'Fora das vendas', 'requires_zt' => false],
         'multibanco' => ['group' => 'payments', 'label' => 'Multibanco', 'helper' => '', 'requires_zt' => false],
-        'zticket' => ['group' => 'payments', 'label' => 'Top up', 'helper' => '', 'requires_zt' => true],
+        'zticket' => ['group' => 'payments', 'label' => 'Event Card', 'helper' => '', 'requires_zt' => true],
         'cash' => ['group' => 'payments', 'label' => 'Dinheiro', 'helper' => '', 'requires_zt' => false],
         'other_payments' => ['group' => 'payments', 'label' => 'Outros pagamentos', 'helper' => '', 'requires_zt' => false],
         'loaded' => ['group' => 'top_up', 'label' => 'Valor carregado', 'helper' => 'carregamentos Top up', 'requires_zt' => true],
@@ -77,11 +77,11 @@ class DashboardConfigurationService
             'customized' => false,
             'sections' => $this->defaultItems(self::SECTION_DEFINITIONS, $showZt),
             'blocks' => $this->defaultItems(self::BLOCK_DEFINITIONS, $showZt, [
-                'overview' => ['label' => $showZt ? 'Total sem Top up' : 'Total faturado'],
+                'overview' => ['label' => $showZt ? 'Total' : 'Total faturado'],
                 'movement' => ['label' => $showZt ? 'Vendas e carregamentos Top up' : 'Vendas do evento'],
             ]),
             'metrics' => $this->defaultItems(self::METRIC_DEFINITIONS, $showZt, [
-                'total_without_zt' => ['label' => $showZt ? 'Total sem Top up' : 'Total faturado'],
+                'total_without_zt' => ['label' => $showZt ? 'Total' : 'Total faturado'],
                 'other_movements' => ['helper' => $showZt ? 'Fora de vendas e Top up' : 'Fora das vendas'],
             ]),
         ];
